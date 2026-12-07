@@ -1,0 +1,5 @@
+{
+    "knn__n_neighbors": 39,
+    "knn__p": 1,
+    "knn__weights": "uniform"
+}
